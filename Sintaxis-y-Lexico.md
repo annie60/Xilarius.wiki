@@ -18,7 +18,10 @@
 * escrita
 * decision
 * numero
+
+***
+
 ## Tipos de datos
-1. Numero: Uno o mas caracteres numéricos (0-9)
-2. Escrita: Cadena de uno o mas caracteres (a-z) en mayúsculas o minúsculas, encerrado entre doble comillas (")
-3. Decision: Solo las palabras reservadas 'verdadero' o 'falso', en minúsculas.
+1. __Numero__: Uno o mas caracteres numéricos (0-9)
+2. __Escrita__: Cadena de uno o mas caracteres (a-z) en mayúsculas o minúsculas, encerrado entre doble comillas (")
+3. __Decision__: Solo las palabras reservadas 'verdadero' o 'falso', en minúsculas.
