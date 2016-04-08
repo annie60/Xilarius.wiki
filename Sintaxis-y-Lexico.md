@@ -1,17 +1,26 @@
 ## Palabras Reservadas
 * siEs
-* repetirHasta
+* repetirMientras
 * crearPersonaje
 * var
 * falso
 * verdadero
-* pared
-* libre
-* meta
+* paredDerecha
+* paredIzquierda
+* paredArriba
+* paredAbajo
+* libreDerecha
+* libreIzquierda
+* libreArriba
+* libreAbajo
+* metaDerecha
+* metaIzquierda
+* metaArriba
+* metaAbajo
 * parar
 * responder
-* atras
-* adelante
+* arriba
+* abajo
 * izquierda
 * derecha
 * miPrograma
@@ -25,3 +34,7 @@
 1. __Numero__: Uno o mas caracteres numéricos (0-9)
 2. __Escrita__: Cadena de uno o mas caracteres (a-z) en mayúsculas o minúsculas, encerrado entre doble comillas (")
 3. __Decision__: Solo las palabras reservadas 'verdadero' o 'falso', en minúsculas.
+
+## Operadores y Separadores
+
+__+  -  *  /  == <>  ;  .  {}  ()__
