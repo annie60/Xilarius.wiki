@@ -3,23 +3,17 @@
 ¿Qué quieres ser cuando seas grande? Es una de las primeras preguntas que 
 se les hace a los niños/niñas que empiezan primaria y entre las respuestas populares 
 se encuentra bombero, maestro y doctor, profesiones conocidas, populares y de las 
-que saben cómo es el trabajo. Los niños en la actualidad crecen con una increíble ex-
-
+que saben cómo es el trabajo. Los niños en la actualidad crecen con una increíble ex
 posición hacia las tecnologías digitales; sin embargo, nunca se le enseña que lo que 
 está detrás de ese juego que les encanta o la página donde ven esos videos es trabajo 
-de un programador y lo que es más importante, que ellos también pueden llegar a ha-
-
-cerlo.
+de un programador y lo que es más importante, que ellos también pueden llegar a hacerlo.
 En la actualidad la demanda de ingenieros en tecnologías computacionales es 
 muy alta; sin embargo, la cantidad de niños que interesada en el estudio de esta área 
 es escasa. Ya sea por la falta de conocimiento o la creencia de que es muy complejo. 
-Esta área es en la que se pretende intervenir, creando algo que no solo llame la aten-
-ción de los niños; si no que también se diviertan mientras construyen una solución. 
+Esta área es en la que se pretende intervenir, creando algo que no solo llame la atención de los niños; si no que también se diviertan mientras construyen una solución. 
 Nuestra herramienta permitirá que los alumnos de cualquier escuela primaria, 
 que cuente con equipos de cómputo, tomen un curso práctico que les dará una vista 
-muy general de que sucede del otro lado de las aplicaciones y las enormes posibilida-
-des que existen para desarrollar fácilmente las ideas que tengan, rompiendo así la aso-
-ciación que pueden tener de programar es igual a imposible.
+muy general de que sucede del otro lado de las aplicaciones y las enormes posibilidades que existen para desarrollar fácilmente las ideas que tengan, rompiendo así la asociación que pueden tener de programar es igual a imposible.
 
 ## Objetivo
 Nuestro objetivo con este proyecto es diseñar y desarrollar una herramienta que 
