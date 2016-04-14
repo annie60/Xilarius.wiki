@@ -4,9 +4,11 @@
 se les hace a los niños/niñas que empiezan primaria y entre las respuestas populares 
 se encuentra bombero, maestro y doctor, profesiones conocidas, populares y de las 
 que saben cómo es el trabajo. Los niños en la actualidad crecen con una increíble ex-
+
 posición hacia las tecnologías digitales; sin embargo, nunca se le enseña que lo que 
 está detrás de ese juego que les encanta o la página donde ven esos videos es trabajo 
 de un programador y lo que es más importante, que ellos también pueden llegar a ha-
+
 cerlo.
 En la actualidad la demanda de ingenieros en tecnologías computacionales es 
 muy alta; sin embargo, la cantidad de niños que interesada en el estudio de esta área 
