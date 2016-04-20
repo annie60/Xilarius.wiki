@@ -17,16 +17,14 @@ muy general de que sucede del otro lado de las aplicaciones y las enormes posibi
 
 ## Objetivo
 Nuestro objetivo con este proyecto es diseñar y desarrollar una herramienta que 
-permita que con poco esfuerzo del usuario, se puedan generar pequeñas pero podero-
-sas soluciones. La idea es utilizar una interfaz gráfica donde el niño vea a Xilarius (per-
-sonaje principal del sistema), una meta y un recuadro para introducir las instrucciones 
+permita que con poco esfuerzo del usuario, se puedan generar pequeñas pero poderosas soluciones. La idea es utilizar una interfaz gráfica donde el niño vea a Xilarius (personaje principal del sistema), una meta y un recuadro para introducir las instrucciones 
 que quiera que Xilarius ejecute. Las instrucciones deberán de generar como resultado 
 que Xilarius llegue a la meta propuesta.
 Pensamos que la aplicación oficial de nuestra herramienta sería en los cursos de 
 computación que se ofrecen en las escuelas primarias, ya que el uso de este lenguaje 
 será intuitivo y el instructor puede estar virtual o presencialmente a la hora de la sesión. 
 Esto conlleva a que los instructores pueden o no ser profesores de la escuela; cómo se 
-aplica en la iniciativa “The hour of code”, ya que se puede pedir ayuda a voluntarios 
+aplica en la iniciativa [“The hour of code”](https://hourofcode.com/), ya que se puede pedir ayuda a voluntarios 
 que tengan las ideas básicas de programación para que enseñe el curso.
 Al final del día se espera que el usuario que esté programando pueda desarrollar 
 la lógica, mediante un set de instrucciones que le dará al sistema, para que Xilarius 
