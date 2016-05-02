@@ -29,5 +29,7 @@ que tengan las ideas básicas de programación para que enseñe el curso.
 Al final del día se espera que el usuario que esté programando pueda desarrollar 
 la lógica, mediante un set de instrucciones que le dará al sistema, para que Xilarius 
 pueda llegar a la meta.
+## Tutorial
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/S2NTQnxf4_c/0.jpg)](http://www.youtube.com/watch?v=S2NTQnxf4_c "Tutorial")
 ## Estatus Actual
-En desarrollo
+Completo
